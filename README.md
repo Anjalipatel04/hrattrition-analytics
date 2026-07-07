@@ -198,11 +198,7 @@ hr-attrition-analytics/
 
 ## 👤 Author
 
-**Munish Kumar** — Data Analyst | Python | SQL | Machine Learning  
-📧 mk611453@gmail.com | 📍 Palampur, Himachal Pradesh  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Munishx01-181717?style=flat&logo=github)](https://github.com/Munishx01)
-
+**Anjali Patel Lodhi** — Data Analyst | Python | SQL | Machine Learning  
 ---
 
 *"People are your greatest asset — data helps you protect them."* 👥
